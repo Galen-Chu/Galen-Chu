@@ -8,16 +8,16 @@
 | # | 專案 Project | 簡介 Description |
 |---|------|------|
 | 1 | [EcologicNatureEquation](https://github.com/Galen-Chu/EcologicNatureEquation) | 五元益智解謎：以太陽、雨、森林、大地、海洋為核心的 20 款獨立益智小遊戲合集——TypeScript＋Vite，246 單元測試＋104 E2E，GitHub Pages 上線<br>*20 puzzle mini-games built on five natural elements* |
-| 2 | [ECodeProgramLang](https://github.com/Galen-Chu/ECodeProgramLang) | SymboLine 符號車站：形式與半形式語言及人工語言的分級互動學習站——以鐵道與演化譜系整理邏輯、數學、七大程式語言演化系統與五線譜／化學／盲文／棋譜等記譜（6 月台・65 路線・420 符號，GitHub Pages 上線）<br>*graded interactive learning for formal & semi-formal notation systems* |
+| 2 | [ECodeProgramLang](https://github.com/Galen-Chu/ECodeProgramLang) | SymboLine 符號車站：形式與半形式語言及人工語言的分級互動學習站——以鐵道與演化譜系整理邏輯、數學、七大程式語言演化系統與五線譜／化學／盲文／棋譜等記譜；6 月台・65 路線・420 符號，GitHub Pages 上線<br>*graded interactive learning for formal & semi-formal notation systems* |
 | 3 | [EbbFlowTide](https://github.com/Galen-Chu/EbbFlowTide) | 島流：台灣人口流動互動地圖——遷徙去向、移民落腳、城市漲退潮；政府開放資料月更管線＋無後端靜態站<br>*an interactive atlas of Taiwan's population flows, built on open data* |
 | 4 | [Needverse](https://github.com/Galen-Chu/Needverse) | WebGPU 單檔 3D 禮物世界：core／gift／params／themes 架構，海洋與宇宙主題——同一份佈局，換一個宇宙送給重要的人<br>*a WebGPU single-file 3D gift world — swap themes, swap universes* |
-| 5 | [Nonlyphony](https://github.com/Galen-Chu/Nonlyphony) | 不只譯：輸入一句話，同時產生多語翻譯、拼音音標、對比解說與發音跟讀回饋——多語並排＝對比學習（音素、音高曲線、裝置端 TTS/ASR）<br>*one sentence in, many languages side by side for contrastive learning* |
-| 6 | [Nextick](https://github.com/Galen-Chu/Nextick) | 台股盤中趨勢儀表板：101 檔觀察清單每 30 分鐘快照、技術指標與警示，盤後模型預測與評估（GCP 免費額度）<br>*intraday Taiwan-stock dashboard: snapshots, alerts & model evaluation* |
-| 7 | [Zendoscape](https://github.com/Galen-Chu/Zendoscape) | 網頁版 3D 人體透視解剖檢視器：骨骼與肌肉分層透視，供身體工作者與動作教練解剖學習（純前端、離線可用）<br>*a web-based 3D anatomy viewer for bodyworkers & movement coaches* |
-| 8 | [Zstatlab](https://github.com/Galen-Chu/Zstatlab) | 生醫統計分析框架：Python 清理 → R 統計 → Quarto 單檔儀表板；Table 1 自動選檢定、存活/Cox、ROC、交叉驗證、配對設計與 Shiny 互動（v2.0・Demo 上線）<br>*biomedical statistics: Python prep, R analysis, Quarto dashboard* |
-| 9 | [Zephrism](https://github.com/Galen-Chu/Zephrism) | 風稜文字 PRISM：為推理解碼遊戲設計的自創象形文字——字根居中，詞性、文法、時態、質地如稜鏡四向折射；字形引擎、組字器、OpenType 字型與解碼遊戲（v1.0・線上四 App）<br>*an invented glyph script where grammar refracts in four directions* |
+| 5 | [Nonlyphony](https://github.com/Galen-Chu/Nonlyphony) | 不只譯：輸入一句話，同時產生多語翻譯、拼音音標、對比解說與發音跟讀回饋——多語並排＝對比學習；音素、音高曲線、裝置端 TTS/ASR<br>*one sentence in, many languages side by side for contrastive learning* |
+| 6 | [Nextick](https://github.com/Galen-Chu/Nextick) | 台股盤中趨勢儀表板：101 檔觀察清單每 30 分鐘快照、技術指標與警示，盤後模型預測與評估，全部署於 Google Cloud 免費額度<br>*intraday Taiwan-stock dashboard: snapshots, alerts & model evaluation* |
+| 7 | [Zendoscape](https://github.com/Galen-Chu/Zendoscape) | 網頁版 3D 人體透視解剖檢視器：骨骼與肌肉分層透視，供身體工作者與動作教練解剖學習；純前端、離線可用<br>*a web-based 3D anatomy viewer for bodyworkers & movement coaches* |
+| 8 | [Zstatlab](https://github.com/Galen-Chu/Zstatlab) | 生醫統計分析框架：Python 清理 → R 統計 → Quarto 單檔儀表板；Table 1 自動選檢定、存活/Cox、ROC、交叉驗證、配對設計與 Shiny 互動；v2.0・Demo 上線<br>*biomedical statistics: Python prep, R analysis, Quarto dashboard* |
+| 9 | [Zephrism](https://github.com/Galen-Chu/Zephrism) | 風稜文字 PRISM：為推理解碼遊戲設計的自創象形文字——字根居中，詞性、文法、時態、質地如稜鏡四向折射；字形引擎、組字器、OpenType 字型與解碼遊戲；v1.0・線上四 App<br>*an invented glyph script where grammar refracts in four directions* |
 | 10 | [Integration-Signal-Analysis](https://github.com/Galen-Chu/Integration-Signal-Analysis) | 訊號整合分析工具<br>*a signal integration & analysis tool* |
-| 11 | [Health-Inbody-System](https://github.com/Galen-Chu/Health-Inbody-System) | 營養與身體組成互動工具（台灣食品成分資料庫）<br>*an interactive nutrition & body-composition tool on the Taiwan food composition database* |
+| 11 | [Health-Inbody-System](https://github.com/Galen-Chu/Health-Inbody-System) | 營養與身體組成互動工具：台灣食品成分資料庫<br>*an interactive nutrition & body-composition tool on the Taiwan food composition database* |
 
 ## 🧪 概念與生活應用 · Concepts & Daily Life
 
