@@ -8,9 +8,9 @@
 | # | 專案 | 簡介 |
 |---|------|------|
 | 1 | [EcologicNatureEquation](https://github.com/Galen-Chu/EcologicNatureEquation) | 五元益智解謎：以太陽、雨、森林、大地、海洋為核心的 20 款獨立益智小遊戲合集——TypeScript＋Vite，246 單元測試＋104 E2E，GitHub Pages 上線 |
-| 2 | [ECodeProgramLang](https://github.com/Galen-Chu/ECodeProgramLang) | SymboLine 符號車站：形式與半形式語言分級互動學習站——以鐵道與演化譜系整理邏輯、數學、六大程式語言譜系與五線譜／化學／棋譜等記譜（5 月台・55 路線・335 符號） |
+| 2 | [ECodeProgramLang](https://github.com/Galen-Chu/ECodeProgramLang) | SymboLine 符號車站：形式與半形式語言及人工語言的分級互動學習站——以鐵道與演化譜系整理邏輯、數學、七大程式語言演化系統與五線譜／化學／盲文／棋譜等記譜（6 月台・65 路線・420 符號，GitHub Pages 上線） |
 | 3 | [EbbFlowTide](https://github.com/Galen-Chu/EbbFlowTide) | 島流：台灣人口流動互動地圖——遷徙去向、移民落腳、城市漲退潮 |
-| 4 | [Needverse](https://github.com/Galen-Chu/Needverse) | 關卡制網頁遊戲（五關設計，已完工四關） |
+| 4 | [Needverse](https://github.com/Galen-Chu/Needverse) | WebGPU 單檔 3D 禮物世界：core／gift／params／themes 架構，海洋與宇宙主題——同一份佈局，換一個宇宙送給重要的人 |
 | 5 | [Nonlyphony](https://github.com/Galen-Chu/Nonlyphony) | 多語音對比學習 App（音素、音高曲線、裝置端 TTS/ASR） |
 | 6 | [Nextick](https://github.com/Galen-Chu/Nextick) | 台股盤中趨勢儀表板：101 檔觀察清單每 30 分鐘快照、技術指標與警示，盤後模型預測與評估（GCP 免費額度） |
 | 7 | [Zendoscape](https://github.com/Galen-Chu/Zendoscape) | 網頁版 3D 人體透視解剖檢視器：骨骼與肌肉分層透視，供身體工作者與動作教練解剖學習（純前端、離線可用） |
