@@ -10,7 +10,7 @@
 | 1 | [EcologicNatureEquation](https://github.com/Galen-Chu/EcologicNatureEquation) | 🧩 五元益智合集｜以太陽・雨・森林・大地・海洋為核心的 20 款解謎小遊戲｜TypeScript＋Vite・246 單元測試・Pages 上線<br>*20 puzzle mini-games built on five natural elements* |
 | 2 | [ECodeProgramLang](https://github.com/Galen-Chu/ECodeProgramLang) | 🚉 SymboLine 符號車站｜邏輯・數學・程式語言・通訊碼與記譜法的分級互動學習站｜6 月台・65 路線・420 符號・SRS 複習・4 實驗室<br>*graded interactive learning for formal & semi-formal notation systems* |
 | 3 | [EbbFlowTide](https://github.com/Galen-Chu/EbbFlowTide) | 🌊 島流｜台灣人口流動互動地圖——遷徙去向・移民落腳・城市漲退潮｜開放資料月更管線・無後端靜態站<br>*an interactive atlas of Taiwan's population flows, built on open data* |
-| 4 | [Needverse](https://github.com/Galen-Chu/Needverse) | 🎁 3D 禮物世界｜WebGPU 單檔網頁：同一份佈局換主題即換宇宙（海洋／宇宙）｜core・gift・params・themes 四層架構<br>*a WebGPU single-file 3D gift world — swap themes, swap universes* |
+| 4 | [Needverse](https://github.com/Galen-Chu/Needverse) | 🎁 3D 禮物世界｜WebGPU 單檔網頁，海洋與宇宙主題——同一份佈局換主題即換宇宙｜core・gift・params・themes 四層架構<br>*a WebGPU single-file 3D gift world — swap themes, swap universes* |
 | 5 | [Nonlyphony](https://github.com/Galen-Chu/Nonlyphony) | 🗣️ 不只譯｜輸入一句話，同時產生多語翻譯・拼音音標・對比解說・跟讀回饋｜多語並排＝對比學習<br>*one sentence in, many languages side by side for contrastive learning* |
 | 6 | [Nextick](https://github.com/Galen-Chu/Nextick) | 📈 台股盤中儀表板｜101 檔觀察清單每 30 分鐘快照・技術指標・警示｜盤後模型預測與評估・GCP 免費額度<br>*intraday Taiwan-stock dashboard: snapshots, alerts & model evaluation* |
 | 7 | [Zendoscape](https://github.com/Galen-Chu/Zendoscape) | 🦴 3D 人體解剖檢視器｜骨骼與肌肉分層透視的網頁版學習工具｜供身體工作者與動作教練・純前端離線可用<br>*a web-based 3D anatomy viewer for bodyworkers & movement coaches* |
