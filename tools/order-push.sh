@@ -14,7 +14,8 @@ README=README.md
 TMP=$(mktemp -d)
 LOG=$TMP/progress.log
 : > "$LOG"
-trap 'rm -rf "$TMP"' EXIT
+KEEPLOG=""
+trap '[ -z "$KEEPLOG" ] && rm -rf "$TMP"' EXIT
 
 # 1) 從 README 解出 1..N 的 repo 名稱（Windows python 輸出 CRLF，須除 \r）
 LIST=$(python - "$README" <<'PY' | tr -d '\r'
@@ -51,7 +52,10 @@ do_push() {
   if ! timeout 120 git -C "$d" push --quiet origin "HEAD:$br" >>"$LOG" 2>&1; then
     sleep 5
     if ! timeout 120 git -C "$d" push --quiet origin "HEAD:$br" >>"$LOG" 2>&1; then
-      echo "FAIL-PUSH $name" >> "$LOG"; return 1
+      sleep 20
+      if ! timeout 120 git -C "$d" push --quiet origin "HEAD:$br" >>"$LOG" 2>&1; then
+        echo "FAIL-PUSH $name" >> "$LOG"; return 1
+      fi
     fi
   fi
   echo "OK $name ($br)" >> "$LOG"
@@ -73,7 +77,12 @@ echo "=== ALL DONE ===" >> "$LOG"
 # 3) 驗證：匿名 API 依 pushed_at 排序列出公開 repo 順序（私有庫不會出現，屬正常）
 sleep 30
 echo "--- repositories page order (top first):" >> "$LOG"
-curl -s "https://api.github.com/users/Galen-Chu/repos?sort=pushed&per_page=100" \
+curl -s "https://api.github.com/users/Galan-Chu/repos?sort=pushed&per_page=100" \
   | python -c "import json,sys; [print(r['name']) for r in json.load(sys.stdin)]" >> "$LOG" 2>&1
-grep -E '^(parsed|===|OK [0-9]|FAIL)' "$LOG" >/dev/null
+if grep -q '^FAIL' "$LOG"; then
+  KEEPLOG=1
+  echo "FAILURES:"
+  grep '^FAIL' "$LOG"
+  sed -n '/FAIL/=' "$LOG" >/dev/null
+fi
 echo "done: $(grep -c '^OK' "$LOG") OK, $(grep -c '^FAIL' "$LOG") FAIL (log: $LOG)"
