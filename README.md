@@ -1,4 +1,4 @@
-# 你好，我是 Galen Chu 👋
+# Hello, I'm Galen Chu 👋
 
 歡迎來到我的 GitHub。以下依我自己的分類與順序，導覽我的全部專案——順序即推薦的閱讀順序。
 *Welcome to my GitHub. Below is a guided tour of all my projects, grouped and ordered my way.*
